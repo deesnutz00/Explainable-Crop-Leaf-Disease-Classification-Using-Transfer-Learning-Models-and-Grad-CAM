@@ -1,4 +1,5 @@
-# 🌿 Plant Disease Classification using Deep Learning
+# 🌿 Explainable-Crop-Leaf-Disease-Classification-Using-Transfer-Learning-Models-and-Grad-CAM
+
 
 ## 📌 Overview
 This project focuses on the automatic classification of plant leaf diseases using deep learning models. Multiple pre-trained convolutional neural networks (CNNs) are used and compared, including EfficientNetB4, ResNet50, and MobileNetV2. Additionally, Grad-CAM is applied to provide visual explanations of model predictions.
