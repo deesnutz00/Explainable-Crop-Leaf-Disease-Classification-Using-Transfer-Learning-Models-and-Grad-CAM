@@ -141,10 +141,7 @@ pip install tensorflow matplotlib numpy opencv-python scikit-learn split-folders
 
 ---
 
-## 👨‍💻 Author
-- Name: Your Name
-- Program: Computer Science
-- Project: Plant Disease Detection using Deep Learning
+
 
 ---
 
